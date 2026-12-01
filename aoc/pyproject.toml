@@ -1,0 +1,13 @@
+[project]
+name = "aoc"
+version = "0.1.0"
+dependencies = [
+    "networkx>=3.7",
+    "shapely>=2.2.0",
+    "sympy>=1.14.0",
+    "z3-solver>=5.4.1.0",
+]
+
+[tool.ruff.lint]
+# Disable fix for unused imports (`F401`).
+unfixable = ["F401"]
